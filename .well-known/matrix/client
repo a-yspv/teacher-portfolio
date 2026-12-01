@@ -1,1 +1,1 @@
-{"m.homeserver":{"base_url":"https://matrix.yspv.ru"}}
+{"m.homeserver":{"base_url":"https://matrix.yspv.ru"},"org.matrix.msc4143.rtc_foci":[{"type":"livekit","livekit_service_url":"https://rtc.yspv.ru/livekit/jwt"}]}
